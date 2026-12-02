@@ -34,3 +34,6 @@ htmlcov/
 
 # OS
 .DS_Store
+
+# Generated tutorial files
+tutorials/outputs/
