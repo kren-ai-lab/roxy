@@ -137,6 +137,10 @@ Run them with:
 bash examples/run_ci_examples.sh
 ```
 
+## Tutorials
+
+The three notebooks in [`tutorials/`](tutorials/README.md) cover descriptor families, configurable descriptors, and assembly of a multi-family feature matrix using the included ABP dataset. Install the local package and JupyterLab as described in the tutorial guide.
+
 ## Descriptor Families
 
 Registry keys are the names used by `roxy compute -d`, config files, and output
