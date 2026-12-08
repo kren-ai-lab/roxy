@@ -174,7 +174,7 @@ If you use Roxy in your research, please cite:
 
 > Medina-Ortiz, D.; Álvarez Saravia, D.; García-Vinuesa, J.
 > *Roxy: Classical Protein Sequence Descriptors for Machine Learning*.
-> Version 0.3.0, 2026. Zenodo.
+> Version 0.4.0, 2026. Zenodo.
 > https://doi.org/10.5281/zenodo.21917534
 
 ```bibtex
@@ -182,12 +182,16 @@ If you use Roxy in your research, please cite:
   author    = {Medina-Ortiz, David and Álvarez Saravia, Diego and García-Vinuesa, Julián},
   title     = {{Roxy}: Classical Protein Sequence Descriptors for Machine Learning},
   year      = {2026},
-  version   = {0.3.0},
+  version   = {0.4.0},
   publisher = {Zenodo},
   doi       = {10.5281/zenodo.21917534},
   url       = {https://doi.org/10.5281/zenodo.21917534}
 }
 ```
 
-To cite this exact release, use the version DOI [10.5281/zenodo.21917801](https://doi.org/10.5281/zenodo.21917801).
-Machine-readable metadata lives in [CITATION.cff](CITATION.cff).
+The DOI above always points to the latest version. To cite a specific release, use its version DOI from the [Zenodo record](https://doi.org/10.5281/zenodo.21917534).
+Machine-readable metadata lives in [CITATION.cff](https://github.com/kren-ai-lab/roxy/blob/main/CITATION.cff).
+
+## License
+
+**MIT**. See [LICENSE](https://github.com/kren-ai-lab/roxy/blob/main/LICENSE).
