@@ -2,7 +2,7 @@
 
 ## Prerequisites
 
-- Python 3.11–3.14
+- Python 3.11-3.14
 - [uv](https://docs.astral.sh/uv/) (package manager)
 
 ## Setup
@@ -13,7 +13,7 @@ cd roxy_library
 uv sync --all-extras
 ```
 
-## Common Tasks
+## Common tasks
 
 ```bash
 uv run task format      # sort imports + ruff format
@@ -32,7 +32,7 @@ uv run roxy --help
 uv run roxy list
 ```
 
-## Adding a Descriptor Family
+## Adding a descriptor family
 
 1. Create `roxy/descriptors/<family_name>/<module>.py`.
 2. Implement a class inheriting `BaseDescriptor` and decorate with `@register`.
@@ -41,12 +41,11 @@ uv run roxy list
 
 See `AGENTS.md` for the full list of families and their source notebooks in `dev_notebooks/`.
 
-## Project Structure
+## Project structure
 
 See `AGENTS.md` for the full package layout.
 
 ## Branches
 
-- `main` — stable releases
-- `refactor/cleanup-base` — current base refactor (S1)
-- `feat/descriptors-<family>` — individual descriptor families (S2/S3)
+- `main`: stable releases
+- `dev`: integration branch; open pull requests against it

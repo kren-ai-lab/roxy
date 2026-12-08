@@ -83,7 +83,7 @@ the default sequence column; pass `--seq-col` when needed.
 
 Record ids: in FASTA the id is the first whitespace-delimited token of the header. CSV and Parquet inputs need an id column, `id` by default or the one named by `--id-col`; there are no positional fallback ids. A missing id column, or empty or duplicated ids, is an error.
 
-The `--config` file nests descriptor parameters under `descriptors:` (`schema_version` is optional). The old flat shape, with descriptor names at the root, is rejected.
+The `--config` file nests descriptor parameters under `descriptors:` (`schema_version` is optional). A flat shape with descriptor names at the root is rejected.
 
 ```yaml
 schema_version: 1
@@ -129,7 +129,7 @@ The repository ships a few plain Python scripts under [`examples/`](examples):
 
 - `examples/basic_api.py` for direct descriptor use from Python
 - `examples/configured_descriptors.py` for parameterized descriptor instances
-- `examples/cli_roundtrip.py` for an end-to-end CLI config and compute flow
+- `examples/cli_roundtrip.py` for a CLI config and compute flow
 
 Run them with:
 
@@ -137,7 +137,7 @@ Run them with:
 bash examples/run_ci_examples.sh
 ```
 
-## Descriptor Families
+## Descriptor families
 
 Registry keys are the names used by `roxy compute -d`, config files, and output
 column prefixes.
@@ -164,9 +164,9 @@ uv run task lint
 uv run roxy --help
 ```
 
-## Related Projects
+## Related projects
 
-- [Sylphy](https://github.com/kren-ai-lab/sylphy) — sequence encoders and pretrained model embeddings
+- [Sylphy](https://github.com/kren-ai-lab/sylphy): sequence encoders and pretrained model embeddings
 
 ## Citation
 
