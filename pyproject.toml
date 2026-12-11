@@ -58,6 +58,10 @@ dev = [
     "taskipy>=1.14",
     "jsonschema>=4.26.0",
 ]
+tutorials = [
+    "ipykernel>=6.29",
+    "nbmake>=1.5",
+]
 
 [project.scripts]
 roxy = "roxy.cli.main:run"
@@ -73,6 +77,9 @@ pattern = '__version__ = "(?P<version>[^"]+)"'
 
 [tool.hatch.build.targets.wheel]
 packages = ["roxy"]
+
+[tool.hatch.build.targets.sdist]
+exclude = ["/tutorials"]
 
 
 [tool.ruff]
@@ -119,12 +126,21 @@ ignore = [
     "T201",    # examples print result snippets by design
 ]
 
+"tutorials/*" = [
+    "D103",    # notebook helper functions need no docstrings
+    "EM101",   # tutorial validation errors favour readable inline messages
+    "EM102",
+    "S101",
+    "T201",    # notebooks print results by design
+    "TRY003",
+]
+
 [tool.taskipy.tasks]
-sort-imports = "ruff check --fix --select I,F401 roxy/ tests/ examples/"
-format = "task sort-imports && ruff format roxy/ tests/ examples/"
-lint = "ruff check roxy/ tests/ examples/"
-lint-fix = "ruff check --fix roxy/ tests/ examples/"
-pyrefly = "pyrefly check roxy/ tests/ examples/"
+sort-imports = "ruff check --fix --select I,F401 roxy/ tests/ examples/ tutorials/"
+format = "task sort-imports && ruff format roxy/ tests/ examples/ tutorials/"
+lint = "ruff check roxy/ tests/ examples/ tutorials/"
+lint-fix = "ruff check --fix roxy/ tests/ examples/ tutorials/"
+pyrefly = "pyrefly check roxy/ tests/ examples/ tutorials/"
 test = "pytest -q"
 test-v = "pytest -v"
 test-cov = "pytest --cov=roxy --cov-report=html"
