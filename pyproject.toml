@@ -78,6 +78,9 @@ pattern = '__version__ = "(?P<version>[^"]+)"'
 [tool.hatch.build.targets.wheel]
 packages = ["roxy"]
 
+[tool.hatch.build.targets.sdist]
+exclude = ["/tutorials"]
+
 
 [tool.ruff]
 line-length = 110
