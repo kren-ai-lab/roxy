@@ -1109,14 +1109,18 @@ Whether those descriptors are statistically informative, redundant, stable, or p
 
 # Requirements
 
-From the Roxy repository root, use Python 3.11 through 3.14 and install the local package and JupyterLab:
+From the Roxy repository root, use Python 3.11 through 3.14 and install the package with the tutorial dependencies (Jupyter kernel and notebook runner):
 
 ```bash
-python -m pip install -e . jupyterlab
-jupyter lab
+uv sync --group tutorials
+uv run jupyter lab tutorials/
 ```
 
-Alternatively, use `uv sync` for the package dependencies and install JupyterLab in that environment. The editable install reads the actual dependency requirements from [`pyproject.toml`](../pyproject.toml). Run the notebooks from the repository root or `tutorials/`.
+The notebooks import the installed `roxy` package and read their data relative to the `tutorials/` folder, so run them with `tutorials/` as the working directory (Jupyter does this by default). To execute all notebooks headlessly:
+
+```bash
+uv run pytest --nbmake tutorials/
+```
 
 Roxy is distributed on PyPI as:
 
